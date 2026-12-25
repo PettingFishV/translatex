@@ -6,7 +6,7 @@
 
 ### 移除（破坏性变更）
 
-- LLM 支持。translatex 重新只做机器翻译；LLM 改写已移到 [not-a-bot](https://github.com/w21180239/not-a-bot)。
+- LLM 支持。translatex 重新只做机器翻译；LLM 改写已移到 [not-a-bot](https://github.com/PettingFishV/not-a-bot)。
 - `openai`、`anthropic`、`deepseek`、`claude-cli`、`opencode-cli` 这几个 Provider，`<llm>:fix` 修复跳及其 `edits` 响应字段。
 - `roundtrip --scorer`、`--best-of`、`--target-score`，请求字段 `scorer`、`bestOf`、`targetScore`，响应字段 `score`、`scorer`、`candidates`，以及配置键 `roundtrip_scorer`。
 - 配置键 `roundtrip_llm` 和 `roundtrip_ladder`，环境变量 `TRANSLATEX_ROUNDTRIP_LLM`，`[provider.*]` 下的 `bin` 设置，`polish` 别名，以及 `benches/`。
