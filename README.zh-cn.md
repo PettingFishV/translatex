@@ -53,7 +53,7 @@
 npm install -g translatex                 # 当前平台的预编译二进制
 cargo install translatex                  # 或从源码构建，Rust 1.89+
 # 或下载预编译二进制
-# https://github.com/w21180239/translatex/releases/latest
+# https://github.com/PettingFishV/translatex/releases/latest
 ```
 
 验证：
@@ -387,7 +387,7 @@ cargo clippy --all-targets
 
 ## 相关项目
 
-想让 AI 写的英文读起来像人写的，见 https://github.com/w21180239/not-a-bot。
+想让 AI 写的英文读起来像人写的，见 https://github.com/PettingFishV/not-a-bot。
 
 ## 许可
 

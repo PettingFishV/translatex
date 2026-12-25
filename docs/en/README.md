@@ -33,7 +33,7 @@
 ## Project information
 
 - **Version:** 0.1.0
-- **Repository:** [github.com/w21180239/translatex](https://github.com/w21180239/translatex)
+- **Repository:** [github.com/PettingFishV/translatex](https://github.com/PettingFishV/translatex)
 - **License:** MIT OR Apache-2.0
 - **Agent integration:** [AGENTS.md](../../AGENTS.md)
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)

@@ -17,7 +17,7 @@ Install the binary, run one request, and turn on shell completion.
 | Method | Command | Notes |
 | --- | --- | --- |
 | Cargo | `cargo install translatex` | Compiles with LTO; a few minutes |
-| Prebuilt | download from [Releases](https://github.com/w21180239/translatex/releases/latest) | Windows, Linux, macOS |
+| Prebuilt | download from [Releases](https://github.com/PettingFishV/translatex/releases/latest) | Windows, Linux, macOS |
 | Source | `cargo build --release` | Binary at `target/release/translatex` |
 
 ## Verify

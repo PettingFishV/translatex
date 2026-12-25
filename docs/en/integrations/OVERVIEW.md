@@ -14,7 +14,7 @@ start and no protocol to negotiate.
 | --- | --- | --- |
 | npm | `npm install -g translatex` | Pulls the per-platform binary package; no install script runs |
 | Cargo | `cargo install translatex --locked` | Builds from source; any platform with Rust 1.89+ |
-| Release archive | [Releases](https://github.com/w21180239/translatex/releases/latest) | `translatex-<target>.tar.gz` with the binary at the root |
+| Release archive | [Releases](https://github.com/PettingFishV/translatex/releases/latest) | `translatex-<target>.tar.gz` with the binary at the root |
 
 The npm package is a shim. The binary lives in a per-platform package
 (`translatex-linux-x64`, `translatex-darwin-arm64`, `translatex-windows-x64`, …)

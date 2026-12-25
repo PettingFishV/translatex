@@ -53,7 +53,7 @@
 npm install -g translatex                 # готовый бинарник для вашей платформы
 cargo install translatex                  # или сборка из исходников, Rust 1.89+
 # или готовый бинарник:
-# https://github.com/w21180239/translatex/releases/latest
+# https://github.com/PettingFishV/translatex/releases/latest
 ```
 
 Проверка:
@@ -363,7 +363,7 @@ api_key = "..."
 - [integrations/README.md](./integrations/README.md): подключение к 24 harness
 - [AGENTS.md](./AGENTS.md): интеграция с агентами
 
-Чтобы текст, написанный ИИ на английском, читался как написанный человеком, см. https://github.com/w21180239/not-a-bot.
+Чтобы текст, написанный ИИ на английском, читался как написанный человеком, см. https://github.com/PettingFishV/not-a-bot.
 
 ## Разработка
 

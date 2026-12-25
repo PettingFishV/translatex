@@ -3,10 +3,10 @@
   "version": "0.4.0",
   "description": "The translatex binary for macOS arm64. Installed automatically by translatex.",
   "license": "MIT OR Apache-2.0",
-  "homepage": "https://github.com/w21180239/translatex",
+  "homepage": "https://github.com/PettingFishV/translatex",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/w21180239/translatex.git"
+    "url": "git+https://github.com/PettingFishV/translatex.git"
   },
   "os": [
     "darwin"

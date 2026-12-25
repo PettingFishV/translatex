@@ -171,7 +171,7 @@ alone. The result is in the source language; the response carries `chain`
 ```bash
 npm install -g translatex
 cargo install translatex
-# or: https://github.com/w21180239/translatex/releases/latest
+# or: https://github.com/PettingFishV/translatex/releases/latest
 ```
 
 Single binary, no runtime dependencies. Per-harness CLI and skill setup:

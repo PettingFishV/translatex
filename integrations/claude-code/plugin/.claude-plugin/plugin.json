@@ -3,10 +3,10 @@
   "description": "Free machine translation for agents through the translatex CLI: keyless engines, JSON output, round-trip checks.",
   "version": "0.1.0",
   "author": {
-    "name": "w21180239"
+    "name": "PettingFishV"
   },
-  "homepage": "https://github.com/w21180239/translatex",
-  "repository": "https://github.com/w21180239/translatex",
+  "homepage": "https://github.com/PettingFishV/translatex",
+  "repository": "https://github.com/PettingFishV/translatex",
   "license": "MIT OR Apache-2.0",
   "keywords": ["translation", "cli", "i18n", "localization"]
 }

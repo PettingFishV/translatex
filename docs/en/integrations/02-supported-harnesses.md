@@ -73,7 +73,7 @@ come from a `translatex` checkout.
 | --- | --- | --- | --- |
 | Claude Code | Skill | `.claude/skills/translatex/SKILL.md` | `mkdir -p .claude/skills/translatex && cp integrations/skill/translatex/SKILL.md .claude/skills/translatex/` |
 | Claude Code | Skill (personal) | `~/.claude/skills/translatex/SKILL.md` | same, under `$HOME` |
-| Claude Code | Plugin | installed by the CLI | `/plugin marketplace add w21180239/translatex` then `/plugin install translatex@translatex` |
+| Claude Code | Plugin | installed by the CLI | `/plugin marketplace add PettingFishV/translatex` then `/plugin install translatex@translatex` |
 | Codex CLI | Skill | `~/.agents/skills/translatex/SKILL.md` | `mkdir -p ~/.agents/skills/translatex && cp integrations/skill/translatex/SKILL.md ~/.agents/skills/translatex/` |
 | Codex CLI | Instructions | `AGENTS.md`, `~/.codex/AGENTS.md` | `cat integrations/guidance/AGENTS.md >> AGENTS.md` |
 | Gemini CLI | Skill | `~/.agents/skills/translatex/SKILL.md` | shared with Codex |

@@ -17,9 +17,9 @@ translatex translate "Hello world" -t zh
 ## Agent setup
 
 The integration is the CLI plus a skill. Give your agent the skill from
-[`integrations/skill/translatex/SKILL.md`](https://github.com/w21180239/translatex/blob/main/integrations/skill/translatex/SKILL.md),
+[`integrations/skill/translatex/SKILL.md`](https://github.com/PettingFishV/translatex/blob/main/integrations/skill/translatex/SKILL.md),
 or the short block in
-[`integrations/guidance/AGENTS.md`](https://github.com/w21180239/translatex/blob/main/integrations/guidance/AGENTS.md)
+[`integrations/guidance/AGENTS.md`](https://github.com/PettingFishV/translatex/blob/main/integrations/guidance/AGENTS.md)
 for harnesses that read a project instructions file.
 
 ```bash
@@ -27,7 +27,7 @@ translatex translate "Hello world" -t zh --format json
 translatex roundtrip "Pay NZD 18,900 by Friday." --from en --preserve @code --format json
 ```
 
-Full harness matrix: https://github.com/w21180239/translatex/tree/main/integrations
+Full harness matrix: https://github.com/PettingFishV/translatex/tree/main/integrations
 
 ## Offline install
 
@@ -41,4 +41,4 @@ Or skip npm entirely:
 cargo install translatex --locked
 ```
 
-Full documentation: https://github.com/w21180239/translatex
+Full documentation: https://github.com/PettingFishV/translatex

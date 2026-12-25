@@ -33,7 +33,7 @@
 ## 项目信息
 
 - **版本：** 0.1.0
-- **仓库：** [github.com/w21180239/translatex](https://github.com/w21180239/translatex)
+- **仓库：** [github.com/PettingFishV/translatex](https://github.com/PettingFishV/translatex)
 - **许可：** MIT OR Apache-2.0
 - **Agent 集成：** [AGENTS.md](../../AGENTS.md)
 - **变更记录：** [CHANGELOG.md](CHANGELOG.md)

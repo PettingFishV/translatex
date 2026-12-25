@@ -27,7 +27,7 @@ The plugin bundles the same skill so a team can install it in one command:
 
 ```bash
 # inside Claude Code
-/plugin marketplace add w21180239/translatex
+/plugin marketplace add PettingFishV/translatex
 /plugin install translatex@translatex
 ```
 

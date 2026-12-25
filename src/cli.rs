@@ -907,7 +907,7 @@ pub fn manifest_document() -> Result<serde_json::Value> {
         "version": crate::core::types::VERSION,
         "description": "Translation with web-first provider fallback, key rotation and structured output.",
         "interface": "cli",
-        "skill": "https://github.com/w21180239/translatex/blob/main/integrations/skill/translatex/SKILL.md",
+        "skill": "https://github.com/PettingFishV/translatex/blob/main/integrations/skill/translatex/SKILL.md",
         "commands": [
             {
                 "name": "translate",
@@ -940,7 +940,7 @@ pub fn manifest_document() -> Result<serde_json::Value> {
         "install": {
             "cargo": "cargo install translatex",
             "npm": "npm install -g translatex",
-            "binary": "https://github.com/w21180239/translatex/releases/latest"
+            "binary": "https://github.com/PettingFishV/translatex/releases/latest"
         }
     }))
 }

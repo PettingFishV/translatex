@@ -21,5 +21,5 @@
 ## Информация о проекте
 
 - **Версия:** 0.1.0
-- **Репозиторий:** [github.com/w21180239/translatex](https://github.com/w21180239/translatex)
+- **Репозиторий:** [github.com/PettingFishV/translatex](https://github.com/PettingFishV/translatex)
 - **Лицензия:** MIT OR Apache-2.0

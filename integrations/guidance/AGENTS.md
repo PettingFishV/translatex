@@ -16,4 +16,4 @@ translatex providers --format json
   Read `missingFacts` and `warnings` after a round trip and report them. Never
   round-trip legal text or numbers the user will check.
 - Retry only when the error says `retryable: true`. Full skill:
-  https://github.com/w21180239/translatex/blob/main/integrations/skill/translatex/SKILL.md
+  https://github.com/PettingFishV/translatex/blob/main/integrations/skill/translatex/SKILL.md

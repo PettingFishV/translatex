@@ -53,7 +53,7 @@ Keyless translation engines are raced in parallel, the first good answer comes b
 npm install -g translatex                 # prebuilt binary for this platform
 cargo install translatex                  # or build from source, Rust 1.89+
 # or grab a prebuilt binary
-# https://github.com/w21180239/translatex/releases/latest
+# https://github.com/PettingFishV/translatex/releases/latest
 ```
 
 Verify:
@@ -388,7 +388,7 @@ Adding a provider: implement `Provider` in `src/providers/<name>.rs`, set `prior
 
 ## Related
 
-For making AI-written English read like a person wrote it, see https://github.com/w21180239/not-a-bot.
+For making AI-written English read like a person wrote it, see https://github.com/PettingFishV/not-a-bot.
 
 ## License
 

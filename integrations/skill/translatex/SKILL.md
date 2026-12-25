@@ -56,7 +56,7 @@ paraphrase the target language once the text is already in it.
 All presets are machine translation, free and about 1 s. They change words and
 keep sentence structure. A third hop loses more facts than the second gains in
 rewriting. For rewriting that rebuilds sentences with an LLM, use
-https://github.com/w21180239/not-a-bot instead.
+https://github.com/PettingFishV/not-a-bot instead.
 
 ## Workflow
 
@@ -146,4 +146,4 @@ The backtick span survived verbatim; provider and latency came from the tool.
 
 ## Reference
 
-Full CLI, provider and error documentation: https://github.com/w21180239/translatex
+Full CLI, provider and error documentation: https://github.com/PettingFishV/translatex

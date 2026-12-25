@@ -107,7 +107,7 @@ under `$HOME` where marked.
 | Harness | Channel | Where |
 | --- | --- | --- |
 | Claude Code | Skill | `.claude/skills/translatex/SKILL.md`, or `~/.claude/skills/translatex/SKILL.md` |
-| Claude Code | Plugin | `/plugin marketplace add w21180239/translatex` then `/plugin install translatex@translatex` |
+| Claude Code | Plugin | `/plugin marketplace add PettingFishV/translatex` then `/plugin install translatex@translatex` |
 | Codex CLI | Skill | `~/.agents/skills/translatex/SKILL.md` |
 | Codex CLI | Instructions | `AGENTS.md`, or `~/.codex/AGENTS.md` |
 | Gemini CLI | Skill | `~/.agents/skills/translatex/SKILL.md` |
